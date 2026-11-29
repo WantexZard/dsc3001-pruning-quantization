@@ -1,0 +1,8 @@
+{
+  "dataset": "sklearn.datasets.load_digits", "pixel_divisor": 16,
+  "eval_size": 360, "cal_size": 360, "eval_seed": 7129, "cal_seed": 7130,
+  "training_seed": 1837, "hidden": 32, "activation": "tanh", "steps": 240,
+  "optimizer": "full-batch Adam", "lr": 0.01, "beta1": 0.9, "beta2": 0.999, "epsilon": 1e-8,
+  "bits": [3,4], "zero_atol": 1e-12, "independent_kl_atol": 2e-13,
+  "dtype": "float64", "rank": "Spearman average exact ties"
+}

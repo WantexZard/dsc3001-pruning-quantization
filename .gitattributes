@@ -1,0 +1,6 @@
+* text=auto
+*.npz binary
+protocol.md -text
+config.json -text
+results/*.csv -text
+results/*.json -text

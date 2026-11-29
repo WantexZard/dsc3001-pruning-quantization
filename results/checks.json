@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "full_forward_checks": 1280,
+  "restorations": 1280,
+  "max_abs_kl_difference": 1.5178830414797062e-17,
+  "rank_checks": 32,
+  "max_abs_rank_difference": 1.1102230246251565e-16,
+  "finite_difference_curvature_error": 1.3964140788136348e-08,
+  "constrained_quadratic_cost": 0.6124999999999998,
+  "independent_correct": 347
+}
